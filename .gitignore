@@ -1,2 +1,5 @@
 .idea
 node_modules
+public/ffmpeg-core.js
+public/ffmpeg-core.wasm
+public/ffmpeg-worker.js
